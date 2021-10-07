@@ -106,7 +106,7 @@ Implementasi yang dipilih adalah menggunakan firebase. Karena scope gamenya hany
 # 4. Technical Design
 
 # 5. Administrative Data
-# 5.1 Firebase 
+## 5.1 Firebase 
 **Item**|**Value**
 :-----:|:-----:
 Project Name|Dilo - Incremental Game
@@ -114,8 +114,6 @@ Project ID|dilo---incremental-game-6a7e9
 Project Number|565234443067
 Package name|com.Dedysteady.IncrementalGame
 Email| Dedysetiadi1708@gmail.com (Owner) <br> mentordga@gmail.com (editor)
-
-
 
 # 6. Reusable Codes
 ## 6.1 Achievement
