@@ -79,7 +79,7 @@ Setiap event yang akan memunculkan achievement, harus meng-assign terlebih dahul
 ### 3.2.3 Selected Implementation
 Implementasi yang dipilih adalah menggunakan singleton, karena scope project sudah tidak membutuhkan event yang memiliki banyak listener, menggunakan singleton dapat memudahkan proses development karena tidak harus membuat semua listener.
 
-### 3.3 Local Save
+## 3.3 Local Save
 Progres pemain akan disimpan dalam penyimpanan local
 
 ### 3.3.1 Implementasi 1 - Menggunakan PlayerPref
@@ -103,3 +103,32 @@ Membutuhkan waktu dan biaya tambahan namun hasil bisa disesuaikan kebutuhan.
 ### 3.4.3 Selected Implementation
 Implementasi yang dipilih adalah menggunakan firebase. Karena scope gamenya hanya membutuhkan untuk menyimpan data sederhana, dan menggunakan fitur gratis yang disediakan firebase sudah cukup.
 
+# 4. Technical Design
+
+# 5. Administrative Data
+# 5.1 Firebase 
+**Item**|**Value**
+:-----:|:-----:
+Project Name|Dilo - Incremental Game
+Project ID|dilo---incremental-game-6a7e9
+Project Number|565234443067
+Package name|com.Dedysteady.IncrementalGame
+Email| Dedysetiadi1708@gmail.com (Owner) <br> mentordga@gmail.com (editor)
+
+
+
+# 6. Reusable Codes
+## 6.1 Achievement
+### 6.1.1 Description
+Code ini memudahkan developer setiap ada event yang ingin diberi achievement.
+
+### 6.1.2 How to use
+- Pada hierarchy, tambahkan gameobject kosong, lalu tambahkan komponen script AchievementController.cs.
+- Assign gameobject Achievement pada script ini.
+- Jika ingin menambahkan jenisnya, tambahkan pada enum AchievementType
+- Isi setiap achievement yang diinginkan dengan menambah kata kunci, serta pesan achievement tersebut.
+- Untuk memunculkan achievement ini, tambahkan fungsi UnlockAchievement(AchievementType, pesan).
+- Run, lalu saat event tersebut terpanggil maka gameobject achievement akan muncul.
+
+# 7. Other Notes
+Game ini masih perlu diberi feature tambahan seperti menu change karakter karena dalam game hanya satu karakter saja yaitu Kirito.
