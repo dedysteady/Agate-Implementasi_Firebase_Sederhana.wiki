@@ -24,7 +24,7 @@ Fitur-fitur yang ada dalam permainan ini :
 - Local Save
 - Cloud Save
 
-# Technical Overview
+# 2. Technical Overview
 ## 2.1 Target System Requirements
 - Platform/OS: Android (Mobile)
 - RAM: 512MB
@@ -54,7 +54,7 @@ Sounds|.mp3/.wav|Game Audio
 Platform|Android
 Programming Language|C#
 
-# Technical Feature
+# 3. Technical Feature
 ## 3.1 Auto Collect
 Pada game, koin akan selalu dihasilkan dengan cara tap playfield game namun itu akan membuang waktu yang cukup lama untuk mengumpulkan koin sebanyak mungkin.
 
