@@ -104,6 +104,10 @@ Membutuhkan waktu dan biaya tambahan namun hasil bisa disesuaikan kebutuhan.
 Implementasi yang dipilih adalah menggunakan firebase. Karena scope gamenya hanya membutuhkan untuk menyimpan data sederhana, dan menggunakan fitur gratis yang disediakan firebase sudah cukup.
 
 # 4. Technical Design
+## 4.1 Class Diagram
+
+## 4.2 Activity Diagram
+![activity](https://user-images.githubusercontent.com/45990233/136511769-4268932b-8568-4d65-85c7-71af48a64938.png)
 
 # 5. Administrative Data
 ## 5.1 Firebase 
