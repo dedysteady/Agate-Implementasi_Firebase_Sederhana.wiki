@@ -105,6 +105,7 @@ Implementasi yang dipilih adalah menggunakan firebase. Karena scope gamenya hany
 
 # 4. Technical Design
 ## 4.1 Class Diagram
+![Untitled Diagram](https://user-images.githubusercontent.com/45990233/136512649-82fe5eb3-6f13-4a3c-bd37-f84ec1061f1c.png)
 
 ## 4.2 Activity Diagram
 ![activity](https://user-images.githubusercontent.com/45990233/136511769-4268932b-8568-4d65-85c7-71af48a64938.png)
